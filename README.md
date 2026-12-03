@@ -1,4 +1,4 @@
-# Data Validation Report Format (DVRF)
+# Data Validation Report Format (DVaRF)
 
 This repository contains the specification of a data format to report validation errors of digital objects.
 
@@ -6,7 +6,7 @@ The current draft is made available at <https://gbv.github.io/data-validation-re
 
 Releases are published as <https://doi.org/10.5281/zenodo.20792190>.
 
-## tl;dr
+## ![dwɔ:rf](mascot/dvarf-simplified.svg) tl;dr 
 
 Errors have a `message`, optional `level`, `types`, and a `position`. The **position** can be given in with multiple locators, for instance by character position, line number, and line/column:
 
@@ -81,6 +81,8 @@ Locators can contain **nested errors** within the addressed part of a document:
 
 Requires `quarto`.
 
-## Implementations
+## Implementations and usage
 
-See <https://github.com/gbv/validation-api-ws>
+- <https://github.com/gbv/validation-api-ws>
+- <https://github.com/deutsche-nationalbibliothek/dvrf-rs>
+- <https://bartoc.org/stats>
